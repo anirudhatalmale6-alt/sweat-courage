@@ -4714,3 +4714,27 @@ a.team-photo { display: block; text-decoration: none; }
   .ts-photo { max-width: 240px; margin: 0 auto; }
   .ts-people .ts-nav { top: 150px; transform: none; }
 }
+/* 30 Nov: module descriptions (rollover on desktop, always shown on touch screens) */
+.ccx-modules li { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; column-gap: 22px; align-items: baseline; outline: none; }
+.ccx-mod-d { grid-column: 2 / 4; font-family: 'Montserrat', sans-serif; font-size: 14.5px; line-height: 1.55; color: var(--text-light); text-transform: none; letter-spacing: 0; margin-top: 4px; }
+@media (hover: hover) {
+  .ccx-modules li { cursor: default; }
+  .ccx-modules li::after { content: '+'; grid-column: 3; grid-row: 1; font-family: 'Montserrat', sans-serif; font-size: 20px; color: var(--gold); transition: transform 0.25s; }
+  .ccx-mod-d { max-height: 0; opacity: 0; overflow: hidden; margin-top: 0; transition: max-height 0.3s ease, opacity 0.25s ease, margin-top 0.3s ease; }
+  .ccx-modules li:hover .ccx-mod-d, .ccx-modules li:focus .ccx-mod-d { max-height: 90px; opacity: 1; margin-top: 6px; }
+  .ccx-modules li:hover::after, .ccx-modules li:focus::after { transform: rotate(45deg); }
+  .ccx-modules li:hover .ccx-mod-t { color: var(--gold); }
+}
+.ccx-purpose { margin: 22px 0 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--gold); }
+.ccx-purpose blockquote { font-family: 'Playfair Display', serif; font-style: italic; font-size: clamp(17px, 1.6vw, 20px); line-height: 1.55; color: var(--text-white); margin: 0 0 8px; }
+.ccx-purpose figcaption { font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+/* 30 Nov: community top video is now 16:9 */
+.ccc-intro.is-wide video { max-width: 100%; aspect-ratio: 16 / 9; object-fit: contain; }
+/* 30 Nov: founder line under the homepage hero video */
+.hp-hero-vid { flex-direction: column; align-items: stretch; }
+.hp-hero-founder { font-size: 16px; line-height: 1.6; color: var(--text-light); margin: 18px 0 0; }
+.hp-hero-founder strong { color: var(--gold); font-weight: 700; }
+.hp-hero-founder a { color: var(--gold); text-decoration: underline; text-underline-offset: 4px; white-space: nowrap; }
+.hp-hero-founder a:hover { color: var(--gold-light); }
+@media (max-width: 860px) { .hp-hero-founder { padding: 0 16px; font-size: 15px; } }
+.ccx-modules li { row-gap: 0; }
