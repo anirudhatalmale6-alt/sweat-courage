@@ -4874,3 +4874,8 @@ a.team-photo { display: block; text-decoration: none; }
 .rs-vid.is-tall video { aspect-ratio: 9 / 16; object-fit: cover; max-width: 340px; margin: 0 auto; }
 .rs-vid.is-wide video { aspect-ratio: 16 / 9; object-fit: cover; }
 @media (max-width: 900px) { .rs-vids { grid-template-columns: 1fr; } .rs-vid.is-tall video { max-width: 300px; } }
+/* 2 Dec: results video rows - three portrait (Purdue) / one wide (Cavalry) */
+.rs-vids.is-three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start; }
+.rs-vids.is-three .rs-vid.is-tall video { max-width: 320px; }
+.rs-vids.is-one { grid-template-columns: minmax(0, 1fr); max-width: 860px; margin-left: auto; margin-right: auto; }
+@media (max-width: 900px) { .rs-vids.is-three { grid-template-columns: 1fr; } }
