@@ -4859,3 +4859,6 @@ a.team-photo { display: block; text-decoration: none; }
 }
 /* 30 Nov: 6 nav items (RESULTS back) - a little less gap on small laptops */
 @media (max-width: 1100px) and (min-width: 1011px) { .nav-links { gap: 14px; } }
+/* 2 Dec: Course hero video (PFA photo as its thumbnail) + module lines are coach quotes */
+.ccx-endorse.is-hero .ccx-endorse-img.is-video video { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 22%; display: block; background: #000; }
+.ccx-mod-d { font-style: italic; }
