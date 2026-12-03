@@ -4971,3 +4971,8 @@ a.team-photo { display: block; text-decoration: none; }
   .mt-line { display: none; }
   .mt-cta { display: flex; justify-content: center; padding: 18px 16px; font-size: 12px; }
 }
+/* 3 Dec: hero title smaller, one phrase per line */
+.hp5-inner { grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: 56px; }
+.hp5-title { font-size: clamp(34px, 4.6vw, 72px); line-height: 1; }
+@media (max-width: 900px) { .hp5-inner { grid-template-columns: 1fr; gap: 30px; } .hp5-title { font-size: 9vw; } }
+@media (min-width: 901px) { .hp5-inner { grid-template-columns: max-content minmax(0, 460px); justify-content: center; gap: 80px; } }
