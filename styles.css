@@ -4976,3 +4976,36 @@ a.team-photo { display: block; text-decoration: none; }
 .hp5-title { font-size: clamp(34px, 4.6vw, 72px); line-height: 1; }
 @media (max-width: 900px) { .hp5-inner { grid-template-columns: 1fr; gap: 30px; } .hp5-title { font-size: 9vw; } }
 @media (min-width: 901px) { .hp5-inner { grid-template-columns: max-content minmax(0, 460px); justify-content: center; gap: 80px; } }
+
+/* 5 Dec: hero v6 - kicker, Explore The Platform, founder credentials + USMNT photo */
+.hp6-grid { max-width: 1200px; margin: 0 auto; padding: 80px 48px 76px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); grid-template-areas: "copy photo" "founder founder"; column-gap: 64px; row-gap: 56px; align-items: center; }
+.hp6-copy { grid-area: copy; }
+.hp6-kicker { margin-bottom: 20px; }
+.hp-hero-v6 .hp5-strap { margin-top: 26px; }
+.hp-hero-v6 .hp5-lead { max-width: 600px; }
+.hp6-photo { grid-area: photo; margin: 0; }
+.hp6-photo img { display: block; width: 100%; aspect-ratio: 9 / 10; object-fit: cover; object-position: center 30%; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 24px 60px rgba(0,0,0,0.55); }
+.hp6-founder { grid-area: founder; border-top: 1px solid rgba(255,255,255,0.14); padding-top: 36px; }
+.hp6-founder .hp5-founder-k { font-family: 'Montserrat', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin: 0 0 24px; }
+.hp6-creds { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px; }
+.hp6-cred { display: flex; align-items: center; gap: 18px; }
+.hp6-logo { flex: 0 0 108px; display: flex; align-items: center; justify-content: center; gap: 6px; padding-right: 18px; border-right: 2px solid var(--gold); align-self: stretch; }
+.hp6-logo img { height: 52px; width: auto; display: block; }
+.hp6-cred.is-pfa .hp6-logo img { height: 30px; }
+.hp6-logo b { font-family: 'Montserrat', sans-serif; font-size: 18px; font-weight: 800; color: #fff; letter-spacing: 0.02em; }
+.hp6-cred-t { font-size: 16px; line-height: 1.5; color: var(--text-light); }
+.hp6-meet { display: inline-block; margin-top: 28px; color: var(--gold); font-size: 16px; text-decoration: underline; text-underline-offset: 4px; }
+.hp6-meet:hover { color: var(--gold-light); }
+@media (max-width: 1100px) { .hp6-creds { grid-template-columns: 1fr; gap: 18px; max-width: 640px; } }
+@media (max-width: 900px) {
+  .hp6-grid { grid-template-columns: 1fr; grid-template-areas: "copy" "founder" "photo"; padding: 50px 16px 56px; row-gap: 34px; }
+  .hp6-founder { padding-top: 28px; }
+  .hp6-logo { flex-basis: 100px; padding-right: 14px; }
+  .hp6-logo img { height: 46px; }
+  .hp6-cred-t { font-size: 15px; }
+}
+.hp6-creds { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr) minmax(0, 1.45fr); }
+.hp6-logo img { height: 64px; }
+.hp6-cred.is-pfa .hp6-logo img { height: 34px; }
+@media (max-width: 1100px) { .hp6-creds { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .hp6-logo img { height: 52px; } .hp6-cred.is-pfa .hp6-logo img { height: 28px; } }
