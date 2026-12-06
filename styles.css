@@ -5009,3 +5009,49 @@ a.team-photo { display: block; text-decoration: none; }
 .hp6-cred.is-pfa .hp6-logo img { height: 34px; }
 @media (max-width: 1100px) { .hp6-creds { grid-template-columns: 1fr; } }
 @media (max-width: 900px) { .hp6-logo img { height: 52px; } .hp6-cred.is-pfa .hp6-logo img { height: 28px; } }
+
+/* 6 Dec: Course page top folds (client visual) */
+.ccx6-hero { margin-top: 70px; background: radial-gradient(ellipse at 10% 0%, rgba(200,150,46,0.10), transparent 55%), var(--bg-primary); border-bottom: 2px solid var(--gold); }
+.ccx6-hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 56px; align-items: center; padding-top: 70px; padding-bottom: 70px; }
+.ccx6-kicker { font-style: italic; font-size: 16px; letter-spacing: 0.12em; }
+.ccx6-title { font-family: 'Bebas Neue', sans-serif; font-weight: 400; font-size: clamp(40px, 4.6vw, 68px); line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; margin: 0 0 22px; }
+.ccx6-lead { font-size: 19px; line-height: 1.6; color: var(--text-light); max-width: 560px; margin: 0 0 30px; }
+.ccx6-cta { font-size: 13px; padding: 17px 30px; }
+.ccx6-photo { margin: 0; }
+.ccx6-photo img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 30% 35%; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); box-shadow: 0 24px 60px rgba(0,0,0,0.55); }
+
+.ccx6-h2 { font-family: 'Bebas Neue', sans-serif; font-weight: 400; font-size: clamp(38px, 4.4vw, 60px); line-height: 1; letter-spacing: 0.02em; text-transform: uppercase; margin: 0 0 12px; }
+.ccx6-h2 .gold { color: var(--gold); font-style: italic; }
+.ccx6-sub { font-size: 19px; color: var(--text-light); margin: 0 0 40px; }
+.ccx6-endorse { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; }
+.ccx6-endorse figure { margin: 0; padding: 6px 40px 6px 0; display: flex; gap: 24px; align-items: flex-start; }
+.ccx6-endorse figure + figure { padding: 6px 0 6px 40px; border-left: 2px solid var(--gold); }
+.ccx6-endorse img { flex: 0 0 150px; width: 150px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; border: 1px solid rgba(255,255,255,0.4); }
+.ccx6-endorse blockquote, .ccx6-alejandro blockquote { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 22px; line-height: 1.45; color: #fff; margin: 0 0 20px; }
+.ccx6-endorse blockquote::first-letter { color: inherit; }
+.ccx6-who { display: block; font-family: 'Montserrat', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); }
+.ccx6-role { display: block; font-size: 15px; color: var(--text-light); margin-top: 4px; }
+
+.ccx6-pg-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 50px; align-items: center; }
+.ccx6-pg-k { font-family: 'Bebas Neue', sans-serif; font-size: clamp(30px, 3vw, 40px); letter-spacing: 0.03em; color: var(--gold); text-transform: uppercase; margin: 0 0 4px; }
+.ccx6-pg-h { margin-bottom: 22px; }
+.ccx6-pg-p { font-size: 19px; line-height: 1.6; color: var(--text-light); margin: 0; }
+.ccx6-pg-media { margin: 0; }
+.ccx6-pg-media video { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #000; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); }
+.ccx6-alejandro { margin: 56px auto 0; max-width: 900px; text-align: center; }
+.ccx6-alejandro blockquote { font-size: 23px; }
+.ccx6-join { text-align: center; margin-top: 44px; padding-top: 44px; border-top: 2px solid var(--gold); }
+.ccx6-testis { padding-top: 70px; padding-bottom: 80px; }
+
+@media (max-width: 900px) {
+  .ccx6-hero-grid { grid-template-columns: 1fr; gap: 32px; padding-top: 44px; padding-bottom: 50px; }
+  .ccx6-photo img { aspect-ratio: 4 / 3; object-position: 30% 30%; }
+  .ccx6-endorse { grid-template-columns: 1fr; gap: 34px; }
+  .ccx6-endorse figure, .ccx6-endorse figure + figure { padding: 0; border-left: 0; }
+  .ccx6-endorse figure + figure { padding-top: 34px; border-top: 2px solid var(--gold); }
+  .ccx6-pg-grid { grid-template-columns: 1fr; gap: 30px; }
+  .ccx6-endorse blockquote, .ccx6-alejandro blockquote { font-size: 19px; }
+  .ccx6-cta { display: flex; justify-content: center; width: 100%; padding: 17px 16px; }
+}
+@media (max-width: 560px) { .ccx6-endorse img { flex-basis: 110px; width: 110px; } .ccx6-endorse figure.has-photo { flex-direction: column; } }
+.ccx6-pg-media video { object-position: center 12%; }
