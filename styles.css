@@ -5059,3 +5059,6 @@ a.team-photo { display: block; text-decoration: none; }
 .ccx6-photo img, .ccx6-hero .ccx6-photo img { aspect-ratio: auto; height: auto; object-fit: initial; }
 .ccx6-photo { max-width: 470px; justify-self: end; }
 @media (max-width: 900px) { .ccx6-photo { max-width: none; justify-self: stretch; } }
+/* 6 Dec: postgraduate fold shows the graduation photo (no video), never cropped */
+.ccx6-pg-media img { display: block; width: 100%; max-width: 520px; height: auto; margin-left: auto; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); }
+@media (max-width: 900px) { .ccx6-pg-media img { max-width: none; } }
