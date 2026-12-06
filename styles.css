@@ -5055,3 +5055,7 @@ a.team-photo { display: block; text-decoration: none; }
 }
 @media (max-width: 560px) { .ccx6-endorse img { flex-basis: 110px; width: 110px; } .ccx6-endorse figure.has-photo { flex-direction: column; } }
 .ccx6-pg-media video { object-position: center 12%; }
+/* 6 Dec: hero photo always shows the whole picture (PFA logo at the bottom) */
+.ccx6-photo img, .ccx6-hero .ccx6-photo img { aspect-ratio: auto; height: auto; object-fit: initial; }
+.ccx6-photo { max-width: 470px; justify-self: end; }
+@media (max-width: 900px) { .ccx6-photo { max-width: none; justify-self: stretch; } }

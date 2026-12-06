@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com/">
 <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=f68">
+<link rel="stylesheet" href="styles.css?v=f69">
 </head>
 <body>
 
@@ -54,8 +54,8 @@
     <h2 class="ccx6-h2"><span class="gold">Trusted</span> At The Highest Level</h2>
     <p class="ccx6-sub">Endorsed by senior leaders and elite coaches at The Football Association.</p>
     <div class="ccx6-endorse">
-      <figure class="ccx6-e"><div><blockquote>&ldquo;I engaged with Drewe because of his unique perspective on performance. He&rsquo;s done a fantastic job of mentoring some of our elite coaches.&rdquo;</blockquote><figcaption><span class="ccx6-who">Tim Dittmer</span><span class="ccx6-role">Head of Coaching, The FA</span></figcaption></div></figure>
-      <figure class="ccx6-e"><div><blockquote>&ldquo;Going through the Connected Coach, Drewe&rsquo;s helped me understand the key part, myself far deeper, so that I connect with the players far more. This has led to some great results this season.&rdquo;</blockquote><figcaption><span class="ccx6-who">Ben Futcher</span><span class="ccx6-role">Elite Coach &amp; Coach Developer, The FA</span></figcaption></div></figure>
+      <figure class="ccx6-e has-photo"><img src="images/cc/tim-dittmer.jpg" alt="Tim Dittmer" loading="lazy"><div><blockquote>&ldquo;I engaged with Drewe because of his unique perspective on performance. He&rsquo;s done a fantastic job of mentoring some of our elite coaches.&rdquo;</blockquote><figcaption><span class="ccx6-who">Tim Dittmer</span><span class="ccx6-role">Head of Coaching, The FA</span></figcaption></div></figure>
+      <figure class="ccx6-e has-photo"><img src="images/cc/ben-futcher.jpg" alt="Ben Futcher" loading="lazy"><div><blockquote>&ldquo;Going through the Connected Coach, Drewe&rsquo;s helped me understand the key part, myself far deeper, so that I connect with the players far more. This has led to some great results this season.&rdquo;</blockquote><figcaption><span class="ccx6-who">Ben Futcher</span><span class="ccx6-role">Elite Coach &amp; Coach Developer, The FA</span></figcaption></div></figure>
     </div>
   </div>
 </section>
@@ -234,6 +234,42 @@
   </div>
 </section>
 
+
+<!-- ===== FOLD 5 - WHAT COACHES HAVE SAID (videos only; WhatsApp screenshots removed 6 Dec) ===== -->
+<section class="hp-fold vasc-fold fold-sep is-alt ccx-said">
+  <div class="container hp-wrap">
+    <h2 class="bigfold-title">What Coaches Have Said</h2>
+    <div class="ccx-said-wrap ccx-vids">
+      <button class="ccx-said-nav is-prev" type="button" aria-label="Previous">&lsaquo;</button>
+      <div class="ccx-said-track">
+        <figure class="ccx-said-item ccx-vid is-wide"><video src="images/cc/vids/coach-vid-1.mp4" poster="images/cc/vids/coach-vid-1.jpg" controls playsinline preload="none"></video></figure>
+        <figure class="ccx-said-item ccx-vid"><video src="images/cc/vids/coach-vid-2.mp4" poster="images/cc/vids/coach-vid-2.jpg" controls playsinline preload="none"></video></figure>
+        <figure class="ccx-said-item ccx-vid"><video src="images/cc/vids/coach-vid-3.mp4" poster="images/cc/vids/coach-vid-3.jpg" controls playsinline preload="none"></video></figure>
+        <figure class="ccx-said-item ccx-vid"><video src="images/cc/vids/coach-vid-4.mp4" poster="images/cc/vids/coach-vid-4.jpg" controls playsinline preload="none"></video></figure>
+        <figure class="ccx-said-item ccx-vid"><video src="images/cc/vids/coach-vid-5.mp4" poster="images/cc/vids/coach-vid-5.jpg" controls playsinline preload="none"></video></figure>
+        <figure class="ccx-said-item ccx-vid"><video src="images/cc/vids/coach-vid-6.mp4" poster="images/cc/vids/coach-vid-6.jpg" controls playsinline preload="none"></video></figure>
+        <figure class="ccx-said-item ccx-vid"><video src="images/hp/film-coach8-v2.mp4" poster="images/hp/film-coach8-v2.jpg" controls playsinline preload="none"></video></figure>
+        <figure class="ccx-said-item ccx-vid"><video src="images/hp/film-coach9-v2.mp4" poster="images/hp/film-coach9-v2.jpg" controls playsinline preload="none"></video></figure>
+        <figure class="ccx-said-item ccx-vid"><video src="images/cc/vids/cornell-film.mp4" poster="images/cc/vids/cornell-film.jpg" controls playsinline preload="none"></video></figure>
+      </div>
+      <button class="ccx-said-nav is-next" type="button" aria-label="Next">&rsaquo;</button>
+    </div>
+  </div>
+</section>
+<script>
+  (function () {
+    document.querySelectorAll('.ccx-said-wrap').forEach(function (w) {
+      var t = w.querySelector('.ccx-said-track');
+      function step(d) { var c = t.querySelector('.ccx-said-item'); t.scrollBy({ left: d * (c ? c.offsetWidth + 20 : 300), behavior: 'smooth' }); }
+      function upd() { w.classList.toggle('no-scroll', t.scrollWidth <= t.clientWidth + 2); }
+      w.querySelector('.is-prev').addEventListener('click', function () { step(-1); });
+      w.querySelector('.is-next').addEventListener('click', function () { step(1); });
+      window.addEventListener('resize', upd); window.addEventListener('load', upd); upd();
+    });
+    var vids = document.querySelectorAll('.ccx-vids video');
+    vids.forEach(function (v) { v.addEventListener('play', function () { vids.forEach(function (o) { if (o !== v) o.pause(); }); }); });
+  })();
+</script>
 
 <!-- ===== DEMO FORM POPUP ===== -->
 <div class="demo-modal" id="demoModal" aria-hidden="true">
