@@ -5062,3 +5062,6 @@ a.team-photo { display: block; text-decoration: none; }
 /* 6 Dec: postgraduate fold shows the graduation photo (no video), never cropped */
 .ccx6-pg-media img { display: block; width: 100%; max-width: 520px; height: auto; margin-left: auto; border-radius: 10px; border: 1px solid rgba(255,255,255,0.1); }
 @media (max-width: 900px) { .ccx6-pg-media img { max-width: none; } }
+/* 6 Dec: Miller results hero video (logo as cover), course bottom fold holds the testimonial slider */
+.rs-hero-img.is-video video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
+.ccx-said .ts-slider { margin-bottom: 56px; }

@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com/">
 <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=f70">
+<link rel="stylesheet" href="styles.css?v=f71">
 </head>
 <body>
 
@@ -79,51 +79,6 @@
   </div>
 </section>
 
-<!-- ===== COACH TESTIMONIALS (John Smith / Richard Moodie / Tommy Wheeldon Jr) ===== -->
-<section class="hp-fold vasc-fold fold-sep ccx6-testis">
-  <div class="container">
-    <div class="ts-slider" aria-roledescription="carousel" aria-label="What coaches say">
-      <button type="button" class="ts-nav is-prev" aria-label="Previous">&lsaquo;</button>
-      <div class="ts-slide is-on" role="group" aria-roledescription="slide" aria-label="1 of 3">
-        <figure class="ccx-quote"><blockquote>&ldquo;You led me back to being me.&rdquo;</blockquote><figcaption>John Smith &middot; Cornell Men&rsquo;s Soccer</figcaption></figure>
-        <div class="ccx-cornell"><figure><img src="images/cc/cornell-drewe.jpg" alt="Drewe Broughton with the Cornell Men&rsquo;s Soccer head coach holding a Cornell shirt" loading="lazy"></figure><figure><img src="images/cc/cornell-ivy-champions.jpg" alt="Cornell Men&rsquo;s Soccer, Ivy League Champions 2026" loading="lazy"></figure></div>
-      </div>
-      <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" hidden>
-        <figure class="ccx-quote"><blockquote>&ldquo;You&rsquo;ve changed my life&rdquo;</blockquote><figcaption>Richard Moodie &middot; Purdue Women&rsquo;s Soccer</figcaption></figure>
-        <div class="ccx-cornell"><figure><img src="images/cc/purdue-drewe.jpg" alt="Drewe Broughton with Purdue Women&rsquo;s Soccer head coach Richard Moodie" loading="lazy"></figure><figure><img src="images/cc/purdue-big10-champions.jpg" alt="Purdue Women&rsquo;s Soccer, Big Ten Tournament Champions" loading="lazy"></figure></div>
-      </div>
-      <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" hidden>
-        <figure class="ccx-quote"><blockquote>&ldquo;You teach Feel. I&rsquo;ve studied sports science as a leader but no one teaches Feel, it was the final piece.&rdquo;</blockquote><figcaption>Tommy Wheeldon Jr &middot; General Manager, Cavalry FC</figcaption></figure>
-        <div class="ccx-cornell"><figure><img src="images/cc/tommy-drewe.jpg" alt="Drewe Broughton in conversation with Cavalry FC General Manager Tommy Wheeldon Jr" class="ccx-contain" loading="lazy"></figure><figure><img src="images/cc/cavalry-double-champions.jpg" alt="Cavalry FC, Double Champions 2026" loading="lazy"></figure></div>
-      </div>
-      <button type="button" class="ts-nav is-next" aria-label="Next">&rsaquo;</button>
-      <div class="ts-dots"><button type="button" class="ts-dot is-on" aria-label="Show 1"></button><button type="button" class="ts-dot" aria-label="Show 2"></button><button type="button" class="ts-dot" aria-label="Show 3"></button></div>
-    </div>
-<script>
-  (function () {
-    document.querySelectorAll('.ts-slider').forEach(function (el) {
-      var s = el.querySelectorAll('.ts-slide'), d = el.querySelectorAll('.ts-dot'), n = 0;
-      if (s.length < 2) el.classList.add('is-single');
-      function go(k) {
-        n = (k + s.length) % s.length;
-        s.forEach(function (x, i) { x.classList.toggle('is-on', i === n); x.hidden = i !== n; });
-        d.forEach(function (x, i) { x.classList.toggle('is-on', i === n); });
-      }
-      el.querySelector('.is-prev').addEventListener('click', function () { go(n - 1); });
-      el.querySelector('.is-next').addEventListener('click', function () { go(n + 1); });
-      d.forEach(function (x, i) { x.addEventListener('click', function () { go(i); }); });
-      var x0 = null;
-      el.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
-      el.addEventListener('touchend', function (e) {
-        if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
-        if (Math.abs(dx) > 40) go(n + (dx < 0 ? 1 : -1));
-      });
-    });
-  })();
-</script>
-  </div>
-</section>
-
 <!-- ===== FOLD 2 - THE COST OF UNRECOGNISED FEAR ===== -->
 <section class="hp-fold vasc-fold fold-sep is-alt">
   <div class="container hp-wrap">
@@ -154,7 +109,7 @@
 
 <!-- ===== FOLD 2B - RECONNECT ===== -->
 <section class="hp-fold vasc-fold fold-sep ccx-reconnect">
-  <div class="container hp-wrap ccx-reconnect-grid">
+  <div class="container hp-wrap">
     <div>
     <h2 class="hiw-q">Reconnect With Yourself.<br><span class="gold">Free Your Team To Play.</span></h2>
     <p class="hiw-p">Recognise when fear is driving you. Lead with connection and courage.</p>
@@ -163,7 +118,6 @@
       <p class="ccx-aim-line">Greater <span class="gold">intensity</span> without the ball.<br>More <span class="gold">creativity</span> and <span class="gold">courage</span> with it.</p>
     </div>
     </div>
-    <figure class="ccx-side-vid"><video src="images/cc/vids/drewe-team-session.mp4" poster="images/cc/vids/drewe-team-session.jpg" controls playsinline preload="none" aria-label="Drewe Broughton working with a team"></video></figure>
   </div>
 </section>
 
@@ -174,7 +128,7 @@
     <h2 class="hiw-q">Eight Modules.<br><span class="gold">Applied To Your World.</span></h2>
     <div class="ccx-course">
       <div>
-        <div class="vasc-video"><iframe src="https://www.youtube.com/embed/YShpvpAAKFs" title="The Connected Coach" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="vasc-video is-file"><video src="images/cc/vids/course-film.mp4" poster="images/cc/vids/course-film.jpg" controls playsinline preload="none" aria-label="The Connected Coach"></video></div>
         <figure class="ccx-purpose"><blockquote>&ldquo;The purpose isn&rsquo;t to give coaches more knowledge. It&rsquo;s to develop greater self-awareness and turn that awareness into a competitive advantage.&rdquo;</blockquote><figcaption>Drewe Broughton</figcaption></figure>
       </div>
       <ol class="ccx-modules">
@@ -239,9 +193,49 @@
 <section class="hp-fold vasc-fold fold-sep is-alt ccx-said">
   <div class="container hp-wrap">
     <h2 class="bigfold-title">What Coaches Have Said</h2>
+    <div class="ts-slider" aria-roledescription="carousel" aria-label="What coaches say">
+      <button type="button" class="ts-nav is-prev" aria-label="Previous">&lsaquo;</button>
+      <div class="ts-slide is-on" role="group" aria-roledescription="slide" aria-label="1 of 3">
+        <figure class="ccx-quote"><blockquote>&ldquo;You led me back to being me.&rdquo;</blockquote><figcaption>John Smith &middot; Cornell Men&rsquo;s Soccer</figcaption></figure>
+        <div class="ccx-cornell"><figure><img src="images/cc/cornell-drewe.jpg" alt="Drewe Broughton with the Cornell Men&rsquo;s Soccer head coach holding a Cornell shirt" loading="lazy"></figure><figure><img src="images/cc/cornell-ivy-champions.jpg" alt="Cornell Men&rsquo;s Soccer, Ivy League Champions 2026" loading="lazy"></figure></div>
+      </div>
+      <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" hidden>
+        <figure class="ccx-quote"><blockquote>&ldquo;You&rsquo;ve changed my life&rdquo;</blockquote><figcaption>Richard Moodie &middot; Purdue Women&rsquo;s Soccer</figcaption></figure>
+        <div class="ccx-cornell"><figure><img src="images/cc/purdue-drewe.jpg" alt="Drewe Broughton with Purdue Women&rsquo;s Soccer head coach Richard Moodie" loading="lazy"></figure><figure><img src="images/cc/purdue-big10-champions.jpg" alt="Purdue Women&rsquo;s Soccer, Big Ten Tournament Champions" loading="lazy"></figure></div>
+      </div>
+      <div class="ts-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" hidden>
+        <figure class="ccx-quote"><blockquote>&ldquo;You teach Feel. I&rsquo;ve studied sports science as a leader but no one teaches Feel, it was the final piece.&rdquo;</blockquote><figcaption>Tommy Wheeldon Jr &middot; General Manager, Cavalry FC</figcaption></figure>
+        <div class="ccx-cornell"><figure><img src="images/cc/tommy-drewe.jpg" alt="Drewe Broughton in conversation with Cavalry FC General Manager Tommy Wheeldon Jr" class="ccx-contain" loading="lazy"></figure><figure><img src="images/cc/cavalry-double-champions.jpg" alt="Cavalry FC, Double Champions 2026" loading="lazy"></figure></div>
+      </div>
+      <button type="button" class="ts-nav is-next" aria-label="Next">&rsaquo;</button>
+      <div class="ts-dots"><button type="button" class="ts-dot is-on" aria-label="Show 1"></button><button type="button" class="ts-dot" aria-label="Show 2"></button><button type="button" class="ts-dot" aria-label="Show 3"></button></div>
+    </div>
+<script>
+  (function () {
+    document.querySelectorAll('.ts-slider').forEach(function (el) {
+      var s = el.querySelectorAll('.ts-slide'), d = el.querySelectorAll('.ts-dot'), n = 0;
+      if (s.length < 2) el.classList.add('is-single');
+      function go(k) {
+        n = (k + s.length) % s.length;
+        s.forEach(function (x, i) { x.classList.toggle('is-on', i === n); x.hidden = i !== n; });
+        d.forEach(function (x, i) { x.classList.toggle('is-on', i === n); });
+      }
+      el.querySelector('.is-prev').addEventListener('click', function () { go(n - 1); });
+      el.querySelector('.is-next').addEventListener('click', function () { go(n + 1); });
+      d.forEach(function (x, i) { x.addEventListener('click', function () { go(i); }); });
+      var x0 = null;
+      el.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      el.addEventListener('touchend', function (e) {
+        if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+        if (Math.abs(dx) > 40) go(n + (dx < 0 ? 1 : -1));
+      });
+    });
+  })();
+</script>
     <div class="ccx-said-wrap ccx-vids">
       <button class="ccx-said-nav is-prev" type="button" aria-label="Previous">&lsaquo;</button>
       <div class="ccx-said-track">
+        <figure class="ccx-said-item ccx-vid"><video src="images/cc/vids/drewe-team-session.mp4" poster="images/cc/vids/drewe-team-session.jpg" controls playsinline preload="none"></video></figure>
         <figure class="ccx-said-item ccx-vid is-wide"><video src="images/cc/vids/coach-vid-1.mp4" poster="images/cc/vids/coach-vid-1.jpg" controls playsinline preload="none"></video></figure>
         <figure class="ccx-said-item ccx-vid"><video src="images/cc/vids/coach-vid-2.mp4" poster="images/cc/vids/coach-vid-2.jpg" controls playsinline preload="none"></video></figure>
         <figure class="ccx-said-item ccx-vid"><video src="images/cc/vids/coach-vid-3.mp4" poster="images/cc/vids/coach-vid-3.jpg" controls playsinline preload="none"></video></figure>
