@@ -5065,3 +5065,5 @@ a.team-photo { display: block; text-decoration: none; }
 /* 6 Dec: Miller results hero video (logo as cover), course bottom fold holds the testimonial slider */
 .rs-hero-img.is-video video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
 .ccx-said .ts-slider { margin-bottom: 56px; }
+/* 7 Dec: longer module titles wrap tightly on phone */
+.ccx-mod-t { line-height: 1.15; }
