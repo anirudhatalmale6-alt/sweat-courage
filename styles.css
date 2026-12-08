@@ -5067,3 +5067,19 @@ a.team-photo { display: block; text-decoration: none; }
 .ccx-said .ts-slider { margin-bottom: 56px; }
 /* 7 Dec: longer module titles wrap tightly on phone */
 .ccx-mod-t { line-height: 1.15; }
+
+/* 8 Dec: hero - 3 phones top right; founder band = bigger title + stacked credentials beside the USMNT photo */
+.hp6-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 500px); grid-template-areas: "copy phones" "founder founder"; }
+.hp6-phones { grid-area: phones; margin: 0; }
+.hp6-phones img { display: block; width: 100%; height: auto; filter: drop-shadow(0 30px 50px rgba(0,0,0,0.6)); }
+.hp6-founder { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 56px; align-items: center; }
+.hp6-founder .hp5-founder-k { font-family: 'Bebas Neue', sans-serif; font-weight: 400; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.05; letter-spacing: 0.03em; margin: 0 0 28px; }
+.hp6-creds, .hp6-founder .hp6-creds { grid-template-columns: 1fr; gap: 22px; max-width: 640px; }
+.hp6-founder .hp6-photo { grid-area: auto; margin: 0; }
+.hp6-founder .hp6-photo img { aspect-ratio: 9 / 10; }
+@media (max-width: 900px) {
+  .hp6-grid { grid-template-columns: 1fr; grid-template-areas: "copy" "phones" "founder"; }
+  .hp6-phones { max-width: 460px; margin: 0 auto; }
+  .hp6-founder { grid-template-columns: 1fr; gap: 30px; }
+  .hp6-founder .hp5-founder-k { font-size: 32px; margin-bottom: 22px; }
+}
