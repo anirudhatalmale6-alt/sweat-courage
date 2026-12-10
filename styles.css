@@ -5105,3 +5105,36 @@ a.team-photo { display: block; text-decoration: none; }
 .hpp-logo.is-purple { padding: 0; background: #000; overflow: hidden; height: auto; aspect-ratio: 998 / 700; }
 .hpp-logo.is-purple img { width: 100%; height: 100%; max-height: none; object-fit: cover; }
 @media (max-width: 700px) { .hpp-logo.is-purple { height: auto; } }
+
+/* 10 Dec: homepage results cards with full stats (client visual) + 7 trusted partners centred */
+.hpr-k { display: block; font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-light); margin-top: 18px; }
+.hpr-wr { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
+.hpr-wr b, .hpr-pair b, .hpr-big b, .hpr-rank > b { display: block; font-family: 'Bebas Neue', sans-serif; font-weight: 400; line-height: 1; }
+.hpr-wr b { font-size: 54px; }
+.hpr-wr-from b { color: #9a9a9a; }
+.hpr-wr-to b { color: var(--gold); }
+.hpr-wr small, .hpr-pair small, .hpr-big small, .hpr-rank small { display: block; font-size: 15px; color: var(--text-light); margin-top: 4px; }
+.hpr-wr-arrow { color: var(--gold); font-size: 26px; }
+.hpr-bars { display: block; margin-top: 18px; }
+.hpr-bar { display: block; height: 10px; border-radius: 6px; background: rgba(255,255,255,0.12); overflow: hidden; }
+.hpr-bar + .hpr-bar { margin-top: 10px; }
+.hpr-bar i { display: block; height: 100%; border-radius: 6px; background: #8a8a8a; }
+.hpr-bar.is-now i { background: var(--gold); }
+.hpr-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 22px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.14); }
+.hpr-pair b { font-size: 52px; color: var(--gold); }
+.hpr-big { display: block; margin-top: 14px; }
+.hpr-big b { font-size: 72px; color: var(--gold); }
+.hpr-rank { display: flex; align-items: center; gap: 16px; margin-top: 22px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,0.14); }
+.hpr-rank > b { font-size: 52px; color: var(--gold); }
+.hpr-rank strong { display: block; font-size: 18px; font-weight: 700; color: #fff; }
+.hpr-honours .hpr-cup { color: var(--gold); font-size: 19px; }
+.hpr-since { display: block; margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.14); font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); }
+.hpr-card { height: 100%; }
+.hpr-body { flex: 1; display: flex; flex-direction: column; }
+.hpr-since { margin-top: auto; }
+.hpr-honours { margin-bottom: 18px; }
+@media (max-width: 700px) { .hpr-wr b { font-size: 44px; } .hpr-pair b, .hpr-rank > b { font-size: 44px; } .hpr-big b { font-size: 60px; } }
+
+.partner-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.partner-grid .partner-cell { flex: 0 0 calc((100% - 72px) / 3); }
+@media (max-width: 860px) { .partner-grid .partner-cell { flex-basis: calc((100% - 24px) / 2); } }
