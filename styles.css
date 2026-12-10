@@ -5138,3 +5138,5 @@ a.team-photo { display: block; text-decoration: none; }
 .partner-grid { display: flex; flex-wrap: wrap; justify-content: center; }
 .partner-grid .partner-cell { flex: 0 0 calc((100% - 72px) / 3); }
 @media (max-width: 860px) { .partner-grid .partner-cell { flex-basis: calc((100% - 24px) / 2); } }
+/* 10 Dec: Cornell club-app phone image */
+.rs-shot.is-cornell { width: 300px; }
