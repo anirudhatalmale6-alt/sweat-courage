@@ -5140,3 +5140,5 @@ a.team-photo { display: block; text-decoration: none; }
 @media (max-width: 860px) { .partner-grid .partner-cell { flex-basis: calc((100% - 24px) / 2); } }
 /* 10 Dec: Cornell club-app phone image */
 .rs-shot.is-cornell { width: 300px; }
+/* 15 Dec: per-month US Eastern times under the course time */
+.ccx-et { font-size: 15px; line-height: 1.5; color: var(--text-light); margin: 0 0 18px; }

@@ -6,7 +6,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com/">
 <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=f77">
+<link rel="stylesheet" href="styles.css?v=f78">
 </head>
 <body>
 
@@ -155,34 +155,38 @@
           <li><strong>At the end of the course</strong> A certificate of completion.</li>
         </ul>
       </div>
-      <p class="ccx-when">Live Mondays at 6.30pm UK / 1.30pm ET</p>
+      <p class="ccx-when">Live Mondays at 6.30pm UK</p>
+      <p class="ccx-et" id="ccxEt">US Eastern: 1.30pm on 1 and 8 March, then 2.30pm on 15 and 22 March</p>
       <p class="ccx-choose">Choose your course month</p>
       <div class="ccx-months" role="radiogroup" aria-label="Course month">
-        <label class="ccx-month"><input type="radio" name="ccmonth" value="February-2027" data-name="February" checked><span><strong>February 2027</strong><small>1, 8, 15 and 22 February</small></span></label>
-        <label class="ccx-month"><input type="radio" name="ccmonth" value="March-2027" data-name="March"><span><strong>March 2027</strong><small>1, 8, 15 and 22 March</small></span></label>
-        <label class="ccx-month"><input type="radio" name="ccmonth" value="April-2027" data-name="April"><span><strong>April 2027</strong><small>5, 12, 19 and 26 April</small></span></label>
-        <label class="ccx-month"><input type="radio" name="ccmonth" value="May-2027" data-name="May"><span><strong>May 2027</strong><small>3, 10, 17 and 24 May</small></span></label>
-        <label class="ccx-month"><input type="radio" name="ccmonth" value="June-2027" data-name="June"><span><strong>June 2027</strong><small>7, 14, 21 and 28 June</small></span></label>
-        <label class="ccx-month"><input type="radio" name="ccmonth" value="July-2027" data-name="July"><span><strong>July 2027</strong><small>5, 12, 19 and 26 July</small></span></label>
-        <label class="ccx-month"><input type="radio" name="ccmonth" value="August-2027" data-name="August"><span><strong>August 2027</strong><small>2, 9, 16 and 23 August</small></span></label>
-        <label class="ccx-month"><input type="radio" name="ccmonth" value="September-2027" data-name="September"><span><strong>September 2027</strong><small>6, 13, 20 and 27 September</small></span></label>
-        <label class="ccx-month"><input type="radio" name="ccmonth" value="October-2027" data-name="October"><span><strong>October 2027</strong><small>4, 11, 18 and 25 October</small></span></label>
-        <label class="ccx-month"><input type="radio" name="ccmonth" value="November-2027" data-name="November"><span><strong>November 2027</strong><small>1, 8, 15 and 22 November</small></span></label>
+        <label class="ccx-month"><input type="radio" name="ccmonth" autocomplete="off" value="March-2027" data-name="March" data-et="US Eastern: 1.30pm on 1 and 8 March, then 2.30pm on 15 and 22 March" checked><span><strong>March 2027</strong><small>1, 8, 15 and 22 March</small></span></label>
+        <label class="ccx-month"><input type="radio" name="ccmonth" autocomplete="off" value="April-2027" data-name="April" data-et="US Eastern: 1.30pm on all four dates"><span><strong>April 2027</strong><small>5, 12, 19 and 26 April</small></span></label>
+        <label class="ccx-month"><input type="radio" name="ccmonth" autocomplete="off" value="May-2027" data-name="May" data-et="US Eastern: 1.30pm on all four dates"><span><strong>May 2027</strong><small>3, 10, 17 and 24 May</small></span></label>
+        <label class="ccx-month"><input type="radio" name="ccmonth" autocomplete="off" value="June-2027" data-name="June" data-et="US Eastern: 1.30pm on all four dates"><span><strong>June 2027</strong><small>7, 14, 21 and 28 June</small></span></label>
+        <label class="ccx-month"><input type="radio" name="ccmonth" autocomplete="off" value="July-2027" data-name="July" data-et="US Eastern: 1.30pm on all four dates"><span><strong>July 2027</strong><small>5, 12, 19 and 26 July</small></span></label>
+        <label class="ccx-month"><input type="radio" name="ccmonth" autocomplete="off" value="August-2027" data-name="August" data-et="US Eastern: 1.30pm on all four dates"><span><strong>August 2027</strong><small>2, 9, 16 and 23 August</small></span></label>
+        <label class="ccx-month"><input type="radio" name="ccmonth" autocomplete="off" value="September-2027" data-name="September" data-et="US Eastern: 1.30pm on all four dates"><span><strong>September 2027</strong><small>6, 13, 20 and 27 September</small></span></label>
+        <label class="ccx-month"><input type="radio" name="ccmonth" autocomplete="off" value="October-2027" data-name="October" data-et="US Eastern: 1.30pm on all four dates"><span><strong>October 2027</strong><small>4, 11, 18 and 25 October</small></span></label>
+        <label class="ccx-month"><input type="radio" name="ccmonth" autocomplete="off" value="November-2027" data-name="November" data-et="US Eastern: 2.30pm on 1 November, then 1.30pm on 8, 15 and 22 November"><span><strong>November 2027</strong><small>1, 8, 15 and 22 November</small></span></label>
       </div>
       <div class="ccx-cta-row">
-        <a id="ccxBuy" href="https://buy.stripe.com/4gM00jf2t5Ncels0xAeUU1O?client_reference_id=February-2027" target="_blank" rel="noopener" class="btn-gold vasc-buy"><span>Book My <b class="ccx-buy-m">February</b> Place</span> <span>&rarr;</span></a>
+        <a id="ccxBuy" href="https://buy.stripe.com/4gM00jf2t5Ncels0xAeUU1O?client_reference_id=March-2027" target="_blank" rel="noopener" class="btn-gold vasc-buy"><span>Book My <b class="ccx-buy-m">March</b> Place</span> <span>&rarr;</span></a>
         <a href="https://calendly.com/sweatandcourage/15mins" class="btn-outline vasc-buy" target="_blank" rel="noopener">Discuss With Drewe <span>&rarr;</span></a>
       </div>
     </div>
 <script>
   (function () {
     var buy = document.getElementById('ccxBuy'), base = buy.href.split('?')[0];
-    document.querySelectorAll('.ccx-month input').forEach(function (r) {
-      r.addEventListener('change', function () {
-        buy.href = base + '?client_reference_id=' + r.value;
-        buy.querySelector('.ccx-buy-m').textContent = r.getAttribute('data-name');
-      });
-    });
+    var radios = document.querySelectorAll('.ccx-month input');
+    function pick(r) {
+      buy.href = base + '?client_reference_id=' + r.value;
+      buy.querySelector('.ccx-buy-m').textContent = r.getAttribute('data-name');
+      document.getElementById('ccxEt').textContent = r.getAttribute('data-et');
+    }
+    radios.forEach(function (r) { r.addEventListener('change', function () { pick(r); }); });
+    // always open on the first course month, even if the browser restores an older choice
+    function reset() { radios[0].checked = true; pick(radios[0]); }
+    reset(); window.addEventListener('pageshow', reset);
   })();
 </script>
   </div>
